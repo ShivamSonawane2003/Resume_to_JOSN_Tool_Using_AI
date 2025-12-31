@@ -1,0 +1,282 @@
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] Processing file: nagareshivani0520_gmail_com_1739294339_67ab86832e8da7.10589711.pdf
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] File size: 440.07 KB
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] Extracting text from nagareshivani0520_gmail_com_1739294339_67ab86832e8da7.10589711.pdf
+2025-12-12 17:39:38 - resume_parser - INFO - Successfully extracted 5141 characters from PDF
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] ⏱ Text extraction: 0.074 seconds
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] Extracted 5141 characters from resume
+2025-12-12 17:39:38 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] Processing resume with AI model...
+2025-12-12 17:39:38 - model_processor - INFO - Processing resume using OLLAMA backend...
+2025-12-12 17:39:38 - model_processor - INFO - Resume text length: 5141 characters
+2025-12-12 17:39:38 - model_processor - INFO - ⏱ Prompt creation: 0.000 seconds
+2025-12-12 17:39:38 - model_processor - INFO - Generating AI response...
+2025-12-12 17:39:38 - model_processor - INFO - Calling Ollama model: gemma3:1b
+2025-12-12 17:40:29 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-12 17:40:29 - model_processor - INFO - Ollama generated 6060 characters
+2025-12-12 17:40:29 - model_processor - INFO - ⏱ AI response generation: 50.662 seconds
+2025-12-12 17:40:29 - model_processor - INFO - ✓ Model generated 6059 characters
+2025-12-12 17:40:29 - model_processor - INFO - Trying extraction strategy: Brace Matching
+2025-12-12 17:40:29 - model_processor - INFO - ✓ Brace Matching succeeded!
+2025-12-12 17:40:29 - model_processor - INFO - ⏱ JSON extraction: 0.002 seconds
+2025-12-12 17:40:29 - model_processor - INFO -   Extracted 1 education entries from 1 found in resume
+2025-12-12 17:40:29 - model_processor - INFO -   Extracted 2 experience entries from 2 found in resume
+2025-12-12 17:40:29 - model_processor - INFO - ⏱ Data validation & structuring: 0.000 seconds
+2025-12-12 17:40:29 - model_processor - INFO - ⏱ Total processing time: 50.666 seconds
+2025-12-12 17:40:29 - model_processor - INFO - ======================================================================
+2025-12-12 17:40:29 - model_processor - INFO - EXTRACTION SUMMARY:
+2025-12-12 17:40:29 - model_processor - INFO -   Backend: OLLAMA
+2025-12-12 17:40:29 - model_processor - INFO -   Model: gemma3:1b
+2025-12-12 17:40:29 - model_processor - INFO -   Name: Shivani Nagare
+2025-12-12 17:40:29 - model_processor - INFO -   Email: nagareshivani0520@gmail.com
+2025-12-12 17:40:29 - model_processor - INFO -   Education: 1 entries
+2025-12-12 17:40:29 - model_processor - INFO -   Experience: 2 entries
+2025-12-12 17:40:29 - model_processor - INFO -   Skills (Technical): 3
+2025-12-12 17:40:29 - model_processor - INFO -   Certifications: 1
+2025-12-12 17:40:29 - model_processor - INFO -   Projects: 4
+2025-12-12 17:40:29 - model_processor - INFO - ======================================================================
+2025-12-12 17:40:29 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] ⏱ AI processing: 50.668 seconds
+2025-12-12 17:40:29 - app - INFO - [b5e61550-882f-4fcc-b1d4-73b0477570cc] Successfully processed resume in 50.74 seconds
+2025-12-12 17:41:49 - app - INFO - FastAPI application shutting down
+2025-12-12 17:43:53 - app - INFO - Initializing application components...
+2025-12-12 17:43:53 - model_processor - INFO - ======================================================================
+2025-12-12 17:43:53 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-12 17:43:53 - model_processor - INFO - ======================================================================
+2025-12-12 17:43:53 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: gemma3:1b
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Ollama package found
+2025-12-12 17:43:53 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-12 17:43:53 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-12 17:43:53 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Model 'gemma3:1b' is available
+2025-12-12 17:43:53 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-12 17:43:53 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-12 17:43:53 - model_processor - INFO -   ✓ Model test successful
+2025-12-12 17:43:53 - model_processor - INFO - ✓ SUCCESS: Using Ollama backend with model 'gemma3:1b'
+2025-12-12 17:43:53 - model_processor - INFO - ======================================================================
+2025-12-12 17:43:53 - app - INFO - ✓ Using Ollama backend for resume processing
+2025-12-12 17:43:53 - app - INFO - Application components initialized successfully
+2025-12-12 17:43:53 - app - INFO - FastAPI application started
+2025-12-12 17:43:53 - app - INFO - Model loaded: True
+2025-12-12 17:43:53 - app - INFO - Backend: OLLAMA
+2025-12-12 17:43:53 - app - INFO - Model: gemma3:1b
+2025-12-15 10:53:21 - app - INFO - Initializing application components...
+2025-12-15 10:53:21 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:21 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-15 10:53:21 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:21 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: gemma3:1b
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Ollama package found
+2025-12-15 10:53:21 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-15 10:53:21 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-15 10:53:21 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-15 10:53:21 - model_processor - INFO -   ✓ Model 'gemma3:1b' is available
+2025-12-15 10:53:21 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-15 10:53:22 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:53:22 - model_processor - INFO -   ✓ Model test successful
+2025-12-15 10:53:22 - model_processor - INFO - ✓ SUCCESS: Using Ollama backend with model 'gemma3:1b'
+2025-12-15 10:53:22 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:22 - app - INFO - ✓ Using Ollama backend for resume processing
+2025-12-15 10:53:22 - app - INFO - Application components initialized successfully
+2025-12-15 10:53:22 - app - INFO - FastAPI application started
+2025-12-15 10:53:22 - app - INFO - Model loaded: True
+2025-12-15 10:53:22 - app - INFO - Backend: OLLAMA
+2025-12-15 10:53:22 - app - INFO - Model: gemma3:1b
+2025-12-15 10:53:27 - app - INFO - FastAPI application shutting down
+2025-12-15 10:53:49 - app - INFO - Initializing application components...
+2025-12-15 10:53:49 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:49 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-15 10:53:49 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:49 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: gemma3:1b
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Ollama package found
+2025-12-15 10:53:49 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-15 10:53:49 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-15 10:53:49 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Model 'gemma3:1b' is available
+2025-12-15 10:53:49 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-15 10:53:49 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:53:49 - model_processor - INFO -   ✓ Model test successful
+2025-12-15 10:53:49 - model_processor - INFO - ✓ SUCCESS: Using Ollama backend with model 'gemma3:1b'
+2025-12-15 10:53:49 - model_processor - INFO - ======================================================================
+2025-12-15 10:53:49 - app - INFO - ✓ Using Ollama backend for resume processing
+2025-12-15 10:53:49 - app - INFO - Application components initialized successfully
+2025-12-15 10:53:49 - app - INFO - FastAPI application started
+2025-12-15 10:53:49 - app - INFO - Model loaded: True
+2025-12-15 10:53:49 - app - INFO - Backend: OLLAMA
+2025-12-15 10:53:49 - app - INFO - Model: gemma3:1b
+2025-12-15 10:55:21 - app - INFO - FastAPI application shutting down
+2025-12-15 10:56:08 - app - INFO - Initializing application components...
+2025-12-15 10:56:08 - model_processor - INFO - ======================================================================
+2025-12-15 10:56:08 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-15 10:56:08 - model_processor - INFO - ======================================================================
+2025-12-15 10:56:08 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: qwen3:0.6b
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Ollama package found
+2025-12-15 10:56:08 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-15 10:56:08 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-15 10:56:08 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-15 10:56:08 - model_processor - INFO -   ✓ Model 'qwen3:0.6b' is available
+2025-12-15 10:56:08 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-15 10:56:09 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:56:09 - model_processor - WARNING -   ✗ Model test failed - no response generated
+2025-12-15 10:56:09 - model_processor - WARNING - ✗ Ollama initialization failed, falling back to HuggingFace...
+2025-12-15 10:56:09 - model_processor - INFO - [FALLBACK] Attempting to load HuggingFace model: google/gemma-3-1b-it
+2025-12-15 10:56:10 - model_processor - INFO -   ✓ Using device: cuda
+2025-12-15 10:56:10 - model_processor - INFO -   Loading model: google/gemma-3-1b-it
+2025-12-15 10:56:12 - model_processor - INFO -   ✓ Tokenizer loaded
+2025-12-15 10:56:15 - model_processor - INFO -   ✓ Model loaded successfully
+2025-12-15 10:56:15 - model_processor - INFO - ✓ SUCCESS: Using HuggingFace backend with model 'google/gemma-3-1b-it'
+2025-12-15 10:56:15 - model_processor - INFO - ======================================================================
+2025-12-15 10:56:15 - app - WARNING - ⚠ Using HuggingFace backend (Ollama not available)
+2025-12-15 10:56:15 - app - INFO - ℹ To use Ollama: 1) Install Ollama from https://ollama.com
+2025-12-15 10:56:15 - app - INFO - ℹ                 2) Run 'ollama serve' in terminal
+2025-12-15 10:56:15 - app - INFO - ℹ                 3) Run 'ollama pull gemma3:4b' to download model
+2025-12-15 10:56:15 - app - INFO - Application components initialized successfully
+2025-12-15 10:56:15 - app - INFO - FastAPI application started
+2025-12-15 10:56:15 - app - INFO - Model loaded: True
+2025-12-15 10:56:15 - app - INFO - Backend: HUGGINGFACE
+2025-12-15 10:56:15 - app - INFO - Model: google/gemma-3-1b-it
+2025-12-15 10:57:01 - app - INFO - FastAPI application shutting down
+2025-12-15 10:57:27 - app - INFO - Initializing application components...
+2025-12-15 10:57:27 - model_processor - INFO - ======================================================================
+2025-12-15 10:57:27 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-15 10:57:27 - model_processor - INFO - ======================================================================
+2025-12-15 10:57:27 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: gemma3:270m
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Ollama package found
+2025-12-15 10:57:27 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-15 10:57:27 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-15 10:57:27 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-15 10:57:27 - model_processor - INFO -   ✓ Model 'gemma3:270m' is available
+2025-12-15 10:57:27 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-15 10:57:28 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:57:28 - model_processor - INFO -   ✓ Model test successful
+2025-12-15 10:57:28 - model_processor - INFO - ✓ SUCCESS: Using Ollama backend with model 'gemma3:270m'
+2025-12-15 10:57:28 - model_processor - INFO - ======================================================================
+2025-12-15 10:57:28 - app - INFO - ✓ Using Ollama backend for resume processing
+2025-12-15 10:57:28 - app - INFO - Application components initialized successfully
+2025-12-15 10:57:28 - app - INFO - FastAPI application started
+2025-12-15 10:57:28 - app - INFO - Model loaded: True
+2025-12-15 10:57:28 - app - INFO - Backend: OLLAMA
+2025-12-15 10:57:28 - app - INFO - Model: gemma3:270m
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] Processing file: Shivam-Sonawane-CV.pdf
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] File size: 114.26 KB
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] Extracting text from Shivam-Sonawane-CV.pdf
+2025-12-15 10:58:15 - resume_parser - INFO - Successfully extracted 4556 characters from PDF
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] ⏱ Text extraction: 0.157 seconds
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] Extracted 4556 characters from resume
+2025-12-15 10:58:15 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] Processing resume with AI model...
+2025-12-15 10:58:15 - model_processor - INFO - Processing resume using OLLAMA backend...
+2025-12-15 10:58:15 - model_processor - INFO - Resume text length: 4556 characters
+2025-12-15 10:58:15 - model_processor - INFO - ⏱ Prompt creation: 0.000 seconds
+2025-12-15 10:58:15 - model_processor - INFO - Generating AI response...
+2025-12-15 10:58:15 - model_processor - INFO - Calling Ollama model: gemma3:270m
+2025-12-15 10:58:27 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:58:27 - model_processor - INFO - Ollama generated 1281 characters
+2025-12-15 10:58:27 - model_processor - INFO - ⏱ AI response generation: 11.707 seconds
+2025-12-15 10:58:27 - model_processor - INFO - ✓ Model generated 1281 characters
+2025-12-15 10:58:27 - model_processor - INFO - Trying extraction strategy: Brace Matching
+2025-12-15 10:58:27 - model_processor - INFO - ✓ Brace Matching succeeded!
+2025-12-15 10:58:27 - model_processor - INFO - ⏱ JSON extraction: 0.000 seconds
+2025-12-15 10:58:27 - model_processor - INFO -   Extracted 1 education entries from 1 found in resume
+2025-12-15 10:58:27 - model_processor - INFO -   Extracted 1 experience entries from 1 found in resume
+2025-12-15 10:58:27 - model_processor - INFO - ⏱ Data validation & structuring: 0.001 seconds
+2025-12-15 10:58:27 - model_processor - INFO - ⏱ Total processing time: 11.708 seconds
+2025-12-15 10:58:27 - model_processor - INFO - ======================================================================
+2025-12-15 10:58:27 - model_processor - INFO - EXTRACTION SUMMARY:
+2025-12-15 10:58:27 - model_processor - INFO -   Backend: OLLAMA
+2025-12-15 10:58:27 - model_processor - INFO -   Model: gemma3:270m
+2025-12-15 10:58:27 - model_processor - INFO -   Name: Full Name
+2025-12-15 10:58:27 - model_processor - INFO -   Email: email@example.com
+2025-12-15 10:58:27 - model_processor - INFO -   Education: 1 entries
+2025-12-15 10:58:27 - model_processor - INFO -   Experience: 1 entries
+2025-12-15 10:58:27 - model_processor - INFO -   Skills (Technical): 3
+2025-12-15 10:58:27 - model_processor - INFO -   Certifications: 1
+2025-12-15 10:58:27 - model_processor - INFO -   Projects: 1
+2025-12-15 10:58:27 - model_processor - INFO - ======================================================================
+2025-12-15 10:58:27 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] ⏱ AI processing: 11.709 seconds
+2025-12-15 10:58:27 - app - INFO - [5849ec38-4c70-4f7c-a662-f3dfcb68bede] Successfully processed resume in 11.87 seconds
+2025-12-15 10:58:42 - app - INFO - FastAPI application shutting down
+2025-12-15 10:59:05 - app - INFO - Initializing application components...
+2025-12-15 10:59:05 - model_processor - INFO - ======================================================================
+2025-12-15 10:59:05 - model_processor - INFO - MODEL INITIALIZATION - AUTO FALLBACK
+2025-12-15 10:59:05 - model_processor - INFO - ======================================================================
+2025-12-15 10:59:05 - model_processor - INFO - [PRIMARY] Attempting to load Ollama model: gemma3:1b
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Ollama package found
+2025-12-15 10:59:05 - model_processor - INFO -   ℹ Using OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Ollama service is reachable at http://127.0.0.1:11434
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Final OLLAMA_HOST: 127.0.0.1:11434
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Ollama client initialized
+2025-12-15 10:59:05 - model_processor - INFO -   Attempting to connect to Ollama service (attempt 1/3)...
+2025-12-15 10:59:05 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Ollama service is running
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Available models: ['gemma3:1b', 'gemma3:4b', 'gemma3:270m', 'qwen3:0.6b', 'gpt-oss:20b-cloud', 'gpt-oss:120b-cloud', 'qwen3-coder:480b-cloud', 'deepseek-v3.1:671b-cloud', 'llama3.2:latest']
+2025-12-15 10:59:05 - model_processor - INFO -   ✓ Model 'gemma3:1b' is available
+2025-12-15 10:59:05 - model_processor - INFO -   Testing model with sample prompt...
+2025-12-15 10:59:06 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 10:59:06 - model_processor - INFO -   ✓ Model test successful
+2025-12-15 10:59:06 - model_processor - INFO - ✓ SUCCESS: Using Ollama backend with model 'gemma3:1b'
+2025-12-15 10:59:06 - model_processor - INFO - ======================================================================
+2025-12-15 10:59:06 - app - INFO - ✓ Using Ollama backend for resume processing
+2025-12-15 10:59:06 - app - INFO - Application components initialized successfully
+2025-12-15 10:59:06 - app - INFO - FastAPI application started
+2025-12-15 10:59:06 - app - INFO - Model loaded: True
+2025-12-15 10:59:06 - app - INFO - Backend: OLLAMA
+2025-12-15 10:59:06 - app - INFO - Model: gemma3:1b
+2025-12-15 10:59:27 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] Processing file: AnuragGanore-Resume-2025.pdf
+2025-12-15 10:59:27 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] File size: 224.59 KB
+2025-12-15 10:59:27 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] Extracting text from AnuragGanore-Resume-2025.pdf
+2025-12-15 10:59:28 - resume_parser - INFO - Successfully extracted 4653 characters from PDF
+2025-12-15 10:59:28 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] ⏱ Text extraction: 0.264 seconds
+2025-12-15 10:59:28 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] Extracted 4653 characters from resume
+2025-12-15 10:59:28 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] Processing resume with AI model...
+2025-12-15 10:59:28 - model_processor - INFO - Processing resume using OLLAMA backend...
+2025-12-15 10:59:28 - model_processor - INFO - Resume text length: 4653 characters
+2025-12-15 10:59:28 - model_processor - INFO - ⏱ Prompt creation: 0.000 seconds
+2025-12-15 10:59:28 - model_processor - INFO - Generating AI response...
+2025-12-15 10:59:28 - model_processor - INFO - Calling Ollama model: gemma3:1b
+2025-12-15 11:00:02 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-12-15 11:00:02 - model_processor - INFO - Ollama generated 2994 characters
+2025-12-15 11:00:02 - model_processor - INFO - ⏱ AI response generation: 34.462 seconds
+2025-12-15 11:00:02 - model_processor - INFO - ✓ Model generated 2994 characters
+2025-12-15 11:00:02 - model_processor - INFO - Trying extraction strategy: Brace Matching
+2025-12-15 11:00:02 - model_processor - INFO - ✓ Brace Matching succeeded!
+2025-12-15 11:00:02 - model_processor - INFO - ⏱ JSON extraction: 0.001 seconds
+2025-12-15 11:00:02 - model_processor - INFO -   Extracted 2 education entries from 2 found in resume
+2025-12-15 11:00:02 - model_processor - INFO -   Extracted 2 experience entries from 2 found in resume
+2025-12-15 11:00:02 - model_processor - INFO - ⏱ Data validation & structuring: 0.001 seconds
+2025-12-15 11:00:02 - model_processor - INFO - ⏱ Total processing time: 34.466 seconds
+2025-12-15 11:00:02 - model_processor - INFO - ======================================================================
+2025-12-15 11:00:02 - model_processor - INFO - EXTRACTION SUMMARY:
+2025-12-15 11:00:02 - model_processor - INFO -   Backend: OLLAMA
+2025-12-15 11:00:02 - model_processor - INFO -   Model: gemma3:1b
+2025-12-15 11:00:02 - model_processor - INFO -   Name: Anurag Ganore
+2025-12-15 11:00:02 - model_processor - INFO -   Email: anuragganore123@gmail.com
+2025-12-15 11:00:02 - model_processor - INFO -   Education: 2 entries
+2025-12-15 11:00:02 - model_processor - INFO -   Experience: 2 entries
+2025-12-15 11:00:02 - model_processor - INFO -   Skills (Technical): 9
+2025-12-15 11:00:02 - model_processor - INFO -   Certifications: 1
+2025-12-15 11:00:02 - model_processor - INFO -   Projects: 1
+2025-12-15 11:00:02 - model_processor - INFO - ======================================================================
+2025-12-15 11:00:02 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] ⏱ AI processing: 34.469 seconds
+2025-12-15 11:00:02 - app - INFO - [eea02a6e-2b95-4db7-a245-16ebf5b83d5e] Successfully processed resume in 34.73 seconds
+2025-12-15 11:05:16 - app - INFO - FastAPI application shutting down
